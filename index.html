@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gouri Jadhav — Creative designer and web developer. Explore my UI/UX, graphic design and web projects.">
+<title>GOURICREATES — A Creative Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #fbf7f1;
+  --pink: #efd8dc;
+  --lavender: #e5def1;
+  --purple: #756181;
+  --ink: #302b32;
+  --muted: #817782;
+  --white: #fffdfb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23px 8%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251,247,241,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #eee4e5;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--purple);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+}
+
+.nav-links a:hover {
+  color: var(--purple);
+}
+
+.hero {
+  min-height: 620px;
+  padding: 110px 10%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 85% 25%, #eaddea 0, transparent 27%),
+    radial-gradient(circle at 15% 85%, #f2dfe0 0, transparent 30%),
+    var(--cream);
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.eyebrow {
+  color: var(--purple);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(54px, 8vw, 100px);
+  line-height: 1.08;
+  font-weight: 500;
+}
+
+h1 em {
+  color: var(--purple);
+}
+
+.hero p {
+  max-width: 510px;
+  margin: 25px 0 32px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.primary-btn, .secondary-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.primary-btn {
+  background: var(--purple);
+  color: white;
+}
+
+.secondary-btn {
+  border: 1px solid #c9b9cc;
+  margin-left: 10px;
+}
+
+.primary-btn:hover {
+  background: var(--ink);
+  transform: translateY(-3px);
+}
+
+.secondary-btn:hover {
+  background: var(--lavender);
+}
+
+section {
+  padding: 90px 10%;
+}
+
+.section-label {
+  color: var(--purple);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.about {
+  background: var(--white);
+}
+
+.about-content {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.skills span {
+  background: var(--lavender);
+  padding: 9px 16px;
+  border-radius: 25px;
+  font-size: 12px;
+  color: #554961;
+}
+
+.projects {
+  background: var(--cream);
+}
+
+.project-intro {
+  color: var(--muted);
+  margin-bottom: 38px;
+  max-width: 550px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.project-card {
+  background: var(--white);
+  border: 1px solid #eee5e5;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #55496112;
+}
+
+.project-art {
+  height: 210px;
+  display: grid;
+  place-items: center;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 4vw, 42px);
+  text-align: center;
+  padding: 20px;
+}
+
+.art-bloom { background: #eadde2; color: #674d59; }
+.art-mood { background: #ded8ed; color: #55476a; }
+.art-paw { background: #e8dfd1; color: #655744; }
+.art-memory { background: #f0dce0; color: #805568; }
+.art-type { background: #e4e4df; color: #4e514d; }
+
+.project-info {
+  padding: 23px;
+}
+
+.project-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 17px;
+}
+
+.project-link {
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.contact {
+  background: var(--lavender);
+  text-align: center;
+}
+
+.contact p {
+  color: #71687b;
+  max-width: 480px;
+  margin: 0 auto 25px;
+}
+
+.contact .primary-btn {
+  background: var(--ink);
+}
+
+footer {
+  padding: 27px 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--white);
+}
+
+@media(max-width: 650px) {
+  nav {
+    padding: 17px 5%;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .logo { font-size: 21px; }
+
+  .nav-links {
+    gap: 15px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 85px 7%;
+  }
+
+  section {
+    padding: 70px 7%;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-art {
+    height: 185px;
+  }
+
+  .secondary-btn {
+    margin: 12px 0 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="logo" href="#">GOURI<span>CREATES.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Designer · Creator · Dreamer</div>
+    <h1>Ideas become<br><em>beautiful things.</em></h1>
+    <p>
+      Hello, I'm Gouri! A creative designer exploring the world
+      of UI/UX, graphic design and web development.
+      I love turning little ideas into meaningful digital experiences.
+    </p>
+    <a class="primary-btn" href="#projects">Explore my work ↗</a>
+    <a class="secondary-btn" href="#about">A little about me</a>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="section-label">A little introduction</div>
+  <h2>Designing with curiosity.</h2>
+  <div class="about-content">
+    <p>
+      I'm Gouri Jadhav, a BBA(CA) student with a love for
+      creativity, aesthetics and technology. From designing
+      interfaces to experimenting with colours and building
+      websites, I enjoy exploring how design and functionality
+      can come together.
+    </p>
+    <br>
+    <p>
+      I'm always learning, experimenting and collecting
+      inspiration for my next creative idea.
+    </p>
+    <div class="skills">
+      <span>UI/UX Design</span>
+      <span>Graphic Design</span>
+      <span>Web Design</span>
+      <span>HTML & CSS</span>
+      <span>Figma</span>
+      <span>Canva</span>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-label">Selected creations</div>
+  <h2>A few things I've made.</h2>
+  <p class="project-intro">
+    A collection of experiments, designs and digital projects
+    created with curiosity and lots of imagination.
+  </p>
+
+  <div class="project-grid">
+
+    <article class="project-card">
+      <div class="project-art art-bloom">BLOOM ✿</div>
+      <div class="project-info">
+        <h3>BLOOM — Floral Boutique</h3>
+        <p>A floral e-commerce experience exploring beautiful bouquets and thoughtful shopping.</p>
+        <a class="project-link" href="bloom.html">Explore project ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-mood">MOODBOARD ✳</div>
+      <div class="project-info">
+        <h3>Digital Moodboard</h3>
+        <p>A colourful digital journal for collecting ideas, inspiration and creativity.</p>
+        <a class="project-link" href="moodboard.html">Explore project ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-paw">PAWFECT ♡</div>
+      <div class="project-info">
+        <h3>Pawfect — Pet Adoption</h3>
+        <p>A friendly digital experience designed around finding loving homes for pets.</p>
+        <a class="project-link" href="Pawfectttt%20colour.html">Explore project ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-memory">A LITTLE HAPPIER ♡</div>
+      <div class="project-info">
+        <h3>A Little Happier</h3>
+        <p>A personal memory space for saving life's little moments and happy memories.</p>
+        <a class="project-link" href="A_little_happier.html">Explore project ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-type">TYPE & PLAY</div>
+      <div class="project-info">
+        <h3>Typography Experiment</h3>
+        <p>A playful exploration of typography and visual elements.</p>
+        <a class="project-link" href="Type%20with%20elements.html">Explore project ↗</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">Let's connect</div>
+  <h2>Have an idea? Let's create!</h2>
+  <p>
+    I'm always excited to explore creative opportunities,
+    learn something new and collaborate on interesting projects.
+  </p>
+  <a class="primary-btn" href="mailto:YOUR_EMAIL_HERE">
+    Say hello ↗
+  </a>
+</section>
+
+<footer>
+  <span>© 2026 GOURICREATES</span>
+  <span>Made with creativity & a little bit of magic ♡</span>
+</footer>
+
+</body>
+</html>
